@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ToolWinApp/ToolWinApp.vcxproj" Id="ab2c4414-f132-49b5-8899-fe7972841947" />
+</Solution>

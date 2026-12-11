@@ -1,0 +1,9 @@
+﻿Name	x1	y1	x2	y2
+Point	57	105	57	105
+Point	242	153	247	152
+Rectangle	217	94	410	255
+Ellipse	196	129	447	335
+Ellipse	562	330	310	105
+Line	505	94	339	217
+Line	213	95	396	249
+Line	472	279	598	170
